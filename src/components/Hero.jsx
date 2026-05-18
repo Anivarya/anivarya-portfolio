@@ -12,7 +12,7 @@ export default function Hero() {
       style={{
         minHeight: '100vh',
         display: 'flex', alignItems: 'center',
-        padding: 'clamp(5rem, 10vw, 8rem) clamp(1.5rem, 8vw, 6rem)',
+        padding: 'clamp(4rem, 10vw, 8rem) clamp(1rem, 5vw, 6rem)',
         position: 'relative', overflow: 'hidden',
       }}
     >
@@ -37,7 +37,7 @@ export default function Hero() {
       }} />
 
       <div style={{
-        display: 'flex', flexWrap: 'wrap', gap: '4rem',
+        display: 'flex', flexWrap: 'wrap', gap: 'clamp(2rem, 5vw, 4rem)',
         alignItems: 'center', width: '100%', maxWidth: '1400px',
         margin: '0 auto', position: 'relative', zIndex: 1,
       }}>

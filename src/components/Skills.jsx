@@ -150,7 +150,7 @@ export default function Skills() {
     <section
       id="skills"
       style={{
-        padding: 'clamp(5rem, 10vw, 8rem) clamp(1.5rem, 8vw, 6rem)',
+        padding: 'clamp(4rem, 10vw, 8rem) clamp(1rem, 5vw, 6rem)',
         background: T.surface2,
       }}
     >

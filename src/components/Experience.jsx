@@ -127,7 +127,7 @@ export default function Experience() {
     <section
       id="experience"
       style={{
-        padding: 'clamp(5rem, 10vw, 8rem) clamp(1.5rem, 8vw, 6rem)',
+        padding: 'clamp(4rem, 10vw, 8rem) clamp(1rem, 5vw, 6rem)',
         maxWidth: '1200px', margin: '0 auto',
       }}
     >
